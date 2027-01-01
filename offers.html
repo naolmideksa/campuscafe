@@ -4,26 +4,10 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Offers — CampusCafe</title>
-  <style>
-    * { margin:0; padding:0; box-sizing:border-box; font-family:Arial,sans-serif; }
-    body { background:#fff8f0; color:#2b2118; }
-    header { display:flex; justify-content:space-between; align-items:center; gap:16px; flex-wrap:wrap; padding:20px 8%; }
-    .logo { font-size:28px; font-weight:bold; color:#8a4b12; text-decoration:none; }
-    nav { display:flex; gap:16px; flex-wrap:wrap; }
-    nav a { color:#2b2118; text-decoration:none; font-weight:bold; }
-    nav a.active { color:#8a4b12; }
-    main { padding:40px 8% 70px; max-width:1000px; margin:auto; }
-    h1 { font-size:42px; margin-bottom:12px; }
-    .intro { color:#6b5a4a; line-height:1.6; margin-bottom:24px; }
-    .cards { display:grid; grid-template-columns:repeat(auto-fit,minmax(240px,1fr)); gap:20px; }
-    .card { background:white; border-radius:16px; padding:26px; box-shadow:0 4px 16px rgba(0,0,0,.08); }
-    .tag { display:inline-block; background:#f3e2cf; color:#8a4b12; padding:5px 10px; border-radius:20px; font-size:13px; font-weight:bold; margin-bottom:14px; }
-    .card h2 { margin-bottom:10px; }
-    .card p { color:#6b5a4a; line-height:1.6; }
-    footer { text-align:center; padding:24px; color:#6b5a4a; font-size:14px; }
-  </style>
+  <link rel="stylesheet" href="./assets/style.css" />
+  <link rel="stylesheet" href="./assets/customstyles.css">
 </head>
-<body>
+<body class="page">
   <header>
     <a class="logo" href="index.html">☕ CampusCafe</a>
     <nav>
@@ -61,6 +45,6 @@
     </section>
   </main>
 
-  <footer>CampusCafe — made for students</footer>
+  <footer class="mutedtext centertext">CampusCafe — made for students</footer>
 </body>
 </html>

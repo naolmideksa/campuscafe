@@ -1,0 +1,29 @@
+
+.borderradius{
+    border:none;
+    border-radius:3rem;
+}
+
+.accentcolor{
+    color:#8a4b12;
+}
+
+.accentcolorbg{
+    background:#8a4b12;
+}
+
+.mutedtext{
+    color:#6b5a4a;
+}
+
+.centertext{
+    text-align:center;
+}
+
+.anchor{
+    text-decoration:none;
+}
+
+.boldtext{
+    font-weight:bold;
+}

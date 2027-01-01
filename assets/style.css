@@ -1,0 +1,397 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial,sans-serif;
+}
+
+body{
+    background:#fff8f0;
+    color:#2b2118;
+}
+
+header{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    gap:16px;
+    flex-wrap:wrap;
+    padding:20px 8%;
+    position:sticky;
+    top:0;
+    background:#fff8f0;
+    z-index:10;
+}
+
+.logo{
+    font-size:28px;
+    font-weight:bold;
+    color:#8a4b12;
+    text-decoration:none;
+}
+
+nav{
+    display:flex;
+    gap:16px;
+    align-items:center;
+    flex-wrap:wrap;
+}
+
+nav a{
+    color:#2b2118;
+    text-decoration:none;
+    font-weight:bold;
+    transition:color 0.2s;
+}
+
+nav a:hover,
+nav a.active{
+    color:#8a4b12;
+}
+
+.login-btn{
+    background:#8a4b12;
+    color:white !important;
+    padding:10px 22px;
+    text-decoration:none;
+    font-weight:bold;
+    transition:background 0.2s;
+}
+
+.login-btn:hover{
+    background:#6f3a0d;
+}
+
+footer{
+    padding:24px;
+    font-size:14px;
+}
+
+.card{
+    background:white;
+    border-radius:16px;
+    padding:26px;
+    box-shadow:0 4px 16px rgba(0,0,0,0.08);
+    transition:transform 0.2s, box-shadow 0.2s;
+}
+
+.card:hover{
+    transform:translateY(-4px);
+    box-shadow:0 8px 22px rgba(0,0,0,0.12);
+}
+
+.card h2{
+    margin-bottom:10px;
+}
+
+.card p{
+    color:#6b5a4a;
+    line-height:1.6;
+    margin-bottom:10px;
+}
+
+.icon{
+    font-size:36px;
+    margin-bottom:12px;
+}
+
+/* home page */
+
+body.home main{
+    text-align:center;
+    padding:70px 20px;
+}
+
+body.home h1{
+    font-size:52px;
+    margin-bottom:16px;
+}
+
+body.home h1 span{
+    color:#8a4b12;
+}
+
+body.home main p{
+    font-size:18px;
+    color:#6b5a4a;
+    max-width:560px;
+    margin:0 auto 30px;
+    line-height:1.6;
+}
+
+.start-btn{
+    display:inline-block;
+    background:#8a4b12;
+    color:white;
+    padding:14px 34px;
+    text-decoration:none;
+    font-weight:bold;
+    font-size:17px;
+    transition:background 0.2s;
+}
+
+.start-btn:hover{
+    background:#6f3a0d;
+}
+
+.homecards{
+    display:flex;
+    justify-content:center;
+    gap:20px;
+    flex-wrap:wrap;
+    padding:20px 8% 70px;
+}
+
+.homecards .card{
+    padding:28px;
+    width:240px;
+    text-align:center;
+}
+
+.homecards .card h3{
+    margin-bottom:8px;
+}
+
+.homecards .card p{
+    font-size:15px;
+    margin:0;
+}
+
+/* lounges, menu, offers, contract and map pages */
+
+body.page main{
+    padding:40px 8% 70px;
+    max-width:1000px;
+    margin:auto;
+}
+
+body.page main.wide{
+    max-width:1100px;
+}
+
+body.page h1{
+    font-size:42px;
+    margin-bottom:12px;
+}
+
+.intro{
+    color:#6b5a4a;
+    line-height:1.6;
+    margin-bottom:24px;
+}
+
+.search{
+    width:100%;
+    padding:14px;
+    border:1px solid #ddd;
+    border-radius:12px;
+    font-size:16px;
+    margin-bottom:24px;
+}
+
+.cards{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(240px,1fr));
+    gap:20px;
+}
+
+.cards-spaced{
+    margin-bottom:28px;
+}
+
+.tag{
+    display:inline-block;
+    background:#f3e2cf;
+    color:#8a4b12;
+    padding:5px 10px;
+    border-radius:20px;
+    font-size:13px;
+    font-weight:bold;
+    margin-bottom:14px;
+}
+
+.btn{
+    display:inline-block;
+    background:#8a4b12;
+    color:white;
+    padding:10px 18px;
+    text-decoration:none;
+    font-weight:bold;
+    transition:background 0.2s;
+}
+
+.btn:hover{
+    background:#6f3a0d;
+}
+
+.price{
+    color:#8a4b12;
+    font-size:22px;
+    font-weight:bold;
+    margin:14px 0 6px;
+}
+
+.available{
+    color:#237a3b;
+    font-weight:bold;
+}
+
+.finished{
+    color:#b3261e;
+    font-weight:bold;
+}
+
+.map{
+    background:linear-gradient(135deg,#f3e2cf,#dcead7);
+    border-radius:20px;
+    min-height:360px;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    text-align:center;
+    padding:30px;
+    margin-bottom:24px;
+}
+
+.map div{
+    font-size:20px;
+    line-height:1.7;
+}
+
+body.page .box{
+    background:white;
+    border-radius:16px;
+    padding:26px;
+    box-shadow:0 4px 16px rgba(0,0,0,0.08);
+}
+
+body.page .box h2{
+    margin-bottom:10px;
+}
+
+body.page .box li{
+    color:#6b5a4a;
+    line-height:1.7;
+}
+
+body.page .box ul{
+    padding-left:22px;
+    margin-bottom:20px;
+}
+
+/* login and register pages */
+
+body.auth{
+    min-height:100vh;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    padding:20px;
+}
+
+body.auth .box{
+    background:white;
+    width:100%;
+    max-width:380px;
+    border-radius:18px;
+    padding:36px 30px;
+    box-shadow:0 6px 24px rgba(0,0,0,0.10);
+}
+
+body.auth .box.widebox{
+    max-width:420px;
+}
+
+body.auth .logo{
+    display:block;
+    text-align:center;
+    font-size:26px;
+    margin-bottom:6px;
+}
+
+body.auth h1{
+    text-align:center;
+    font-size:24px;
+    margin-bottom:10px;
+}
+
+body.login h1{
+    margin-bottom:24px;
+}
+
+.note{
+    text-align:center;
+    color:#6b5a4a;
+    line-height:1.5;
+    margin-bottom:22px;
+    font-size:14px;
+}
+
+label{
+    display:block;
+    font-weight:bold;
+    margin-bottom:6px;
+    font-size:14px;
+}
+
+input,
+select{
+    width:100%;
+    padding:12px;
+    margin-bottom:16px;
+    border:1px solid #ddd;
+    border-radius:10px;
+    font-size:16px;
+    background:white;
+}
+
+body.login input{
+    margin-bottom:18px;
+}
+
+button{
+    width:100%;
+    padding:13px;
+    background:#8a4b12;
+    color:white;
+    border:none;
+    border-radius:10px;
+    font-size:17px;
+    font-weight:bold;
+    cursor:pointer;
+    transition:background 0.2s;
+}
+
+button:hover{
+    background:#6f3a0d;
+}
+
+.back{
+    display:block;
+    text-align:center;
+    margin-top:18px;
+    color:#8a4b12;
+    text-decoration:none;
+    font-size:14px;
+}
+
+.links{
+    text-align:center;
+    margin-top:18px;
+    line-height:1.8;
+    font-size:14px;
+}
+
+.links a{
+    color:#8a4b12;
+    text-decoration:none;
+    font-weight:bold;
+}
+
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+select:focus-visible{
+    outline:3px solid #d99a4e;
+    outline-offset:2px;
+}

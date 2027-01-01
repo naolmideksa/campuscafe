@@ -4,28 +4,10 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Lounges — CampusCafe</title>
-  <style>
-    * { margin:0; padding:0; box-sizing:border-box; font-family:Arial,sans-serif; }
-    body { background:#fff8f0; color:#2b2118; }
-    header { display:flex; justify-content:space-between; align-items:center; gap:16px; flex-wrap:wrap; padding:20px 8%; }
-    .logo { font-size:28px; font-weight:bold; color:#8a4b12; text-decoration:none; }
-    nav { display:flex; gap:16px; flex-wrap:wrap; }
-    nav a { color:#2b2118; text-decoration:none; font-weight:bold; }
-    nav a.active { color:#8a4b12; }
-    main { padding:40px 8% 70px; max-width:1100px; margin:auto; }
-    h1 { font-size:42px; margin-bottom:12px; }
-    .intro { color:#6b5a4a; line-height:1.6; margin-bottom:24px; }
-    .search { width:100%; padding:14px; border:1px solid #ddd; border-radius:12px; font-size:16px; margin-bottom:24px; }
-    .cards { display:grid; grid-template-columns:repeat(auto-fit,minmax(240px,1fr)); gap:20px; }
-    .card { background:white; border-radius:16px; padding:26px; box-shadow:0 4px 16px rgba(0,0,0,.08); }
-    .card h2 { margin-bottom:10px; }
-    .card p { color:#6b5a4a; line-height:1.6; margin-bottom:10px; }
-    .tag { display:inline-block; background:#f3e2cf; color:#8a4b12; padding:5px 10px; border-radius:20px; font-size:13px; font-weight:bold; margin-bottom:14px; }
-    .btn { display:inline-block; background:#8a4b12; color:white; padding:10px 18px; border-radius:20px; text-decoration:none; font-weight:bold; }
-    footer { text-align:center; padding:24px; color:#6b5a4a; font-size:14px; }
-  </style>
+  <link rel="stylesheet" href="./assets/style.css" />
+  <link rel="stylesheet" href="./assets/customstyles.css">
 </head>
-<body>
+<body class="page">
   <header>
     <a class="logo" href="index.html">☕ CampusCafe</a>
     <nav>
@@ -38,7 +20,7 @@
     </nav>
   </header>
 
-  <main>
+  <main class="wide">
     <h1>University Lounges</h1>
     <p class="intro">Choose a lounge. See its menu, price, offers, rating, and place. Sample lounges are shown until real lounge data is added.</p>
 
@@ -49,25 +31,25 @@
         <span class="tag">SAMPLE • Open</span>
         <h2>Lounge One</h2>
         <p>⭐ 4.5 rating<br>Near the main gate<br>Seats available</p>
-        <a class="btn" href="menu.html">See Menu</a>
+        <a class="btn borderradius" href="menu.html">See Menu</a>
       </article>
 
       <article class="card">
         <span class="tag">SAMPLE • Open</span>
         <h2>Lounge Two</h2>
         <p>⭐ 4.2 rating<br>Near student dormitory<br>Student contract available</p>
-        <a class="btn" href="menu.html">See Menu</a>
+        <a class="btn borderradius" href="menu.html">See Menu</a>
       </article>
 
       <article class="card">
         <span class="tag">SAMPLE • Closed</span>
         <h2>Lounge Three</h2>
         <p>⭐ 4.0 rating<br>Near library<br>Opens tomorrow morning</p>
-        <a class="btn" href="map.html">See Place</a>
+        <a class="btn borderradius" href="map.html">See Place</a>
       </article>
     </section>
   </main>
 
-  <footer>CampusCafe — made for students</footer>
+  <footer class="mutedtext centertext">CampusCafe — made for students</footer>
 </body>
 </html>
