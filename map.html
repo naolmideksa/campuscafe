@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Map — CampusCafe</title>
+  <style>
+    * { margin:0; padding:0; box-sizing:border-box; font-family:Arial,sans-serif; }
+    body { background:#fff8f0; color:#2b2118; }
+    header { display:flex; justify-content:space-between; align-items:center; gap:16px; flex-wrap:wrap; padding:20px 8%; }
+    .logo { font-size:28px; font-weight:bold; color:#8a4b12; text-decoration:none; }
+    nav { display:flex; gap:16px; flex-wrap:wrap; }
+    nav a { color:#2b2118; text-decoration:none; font-weight:bold; }
+    nav a.active { color:#8a4b12; }
+    main { padding:40px 8% 70px; max-width:1000px; margin:auto; }
+    h1 { font-size:42px; margin-bottom:12px; }
+    .intro { color:#6b5a4a; line-height:1.6; margin-bottom:24px; }
+    .map { background:linear-gradient(135deg,#f3e2cf,#dcead7); border-radius:20px; min-height:360px; display:flex; align-items:center; justify-content:center; text-align:center; padding:30px; margin-bottom:24px; }
+    .map div { font-size:20px; line-height:1.7; }
+    .cards { display:grid; grid-template-columns:repeat(auto-fit,minmax(230px,1fr)); gap:20px; }
+    .card { background:white; border-radius:16px; padding:24px; box-shadow:0 4px 16px rgba(0,0,0,.08); }
+    .card h2 { margin-bottom:8px; }
+    .card p { color:#6b5a4a; line-height:1.6; }
+    footer { text-align:center; padding:24px; color:#6b5a4a; font-size:14px; }
+  </style>
+</head>
+<body>
+  <header>
+    <a class="logo" href="index.html">☕ CampusCafe</a>
+    <nav>
+      <a href="lounges.html">Lounges</a>
+      <a href="menu.html">Menu</a>
+      <a href="offers.html">Offers</a>
+      <a href="contract.html">Contract</a>
+      <a class="active" href="map.html">Map</a>
+      <a href="login.html">Login</a>
+    </nav>
+  </header>
+
+  <main>
+    <h1>Find a Lounge</h1>
+    <p class="intro">New students can see where each lounge is and follow directions. Real lounge places will be added later.</p>
+
+    <section class="map" aria-label="Sample map">
+      <div>📍<br><strong>Sample Map</strong><br>Real map pins will be added here.</div>
+    </section>
+
+    <section class="cards">
+      <article class="card"><h2>📍 Lounge One</h2><p>Sample place: near the main gate.</p></article>
+      <article class="card"><h2>📍 Lounge Two</h2><p>Sample place: near student dormitory.</p></article>
+      <article class="card"><h2>📍 Lounge Three</h2><p>Sample place: near library.</p></article>
+    </section>
+  </main>
+
+  <footer>CampusCafe — made for students</footer>
+</body>
+</html>

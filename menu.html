@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Menu — CampusCafe</title>
+  <style>
+    * { margin:0; padding:0; box-sizing:border-box; font-family:Arial,sans-serif; }
+    body { background:#fff8f0; color:#2b2118; }
+    header { display:flex; justify-content:space-between; align-items:center; gap:16px; flex-wrap:wrap; padding:20px 8%; }
+    .logo { font-size:28px; font-weight:bold; color:#8a4b12; text-decoration:none; }
+    nav { display:flex; gap:16px; flex-wrap:wrap; }
+    nav a { color:#2b2118; text-decoration:none; font-weight:bold; }
+    nav a.active { color:#8a4b12; }
+    main { padding:40px 8% 70px; max-width:1000px; margin:auto; }
+    h1 { font-size:42px; margin-bottom:12px; }
+    .intro { color:#6b5a4a; line-height:1.6; margin-bottom:24px; }
+    .cards { display:grid; grid-template-columns:repeat(auto-fit,minmax(230px,1fr)); gap:20px; }
+    .card { background:white; border-radius:16px; padding:26px; box-shadow:0 4px 16px rgba(0,0,0,.08); }
+    .icon { font-size:36px; margin-bottom:12px; }
+    .card h2 { margin-bottom:8px; }
+    .card p { color:#6b5a4a; line-height:1.6; }
+    .price { color:#8a4b12; font-size:22px; font-weight:bold; margin:14px 0 6px; }
+    .available { color:#237a3b; font-weight:bold; }
+    .finished { color:#b3261e; font-weight:bold; }
+    footer { text-align:center; padding:24px; color:#6b5a4a; font-size:14px; }
+  </style>
+</head>
+<body>
+  <header>
+    <a class="logo" href="index.html">☕ CampusCafe</a>
+    <nav>
+      <a href="lounges.html">Lounges</a>
+      <a class="active" href="menu.html">Menu</a>
+      <a href="offers.html">Offers</a>
+      <a href="contract.html">Contract</a>
+      <a href="map.html">Map</a>
+      <a href="login.html">Login</a>
+    </nav>
+  </header>
+
+  <main>
+    <h1>Today's Menu</h1>
+    <p class="intro">Sample menu. Real food, real price, and available or finished status will come from each lounge.</p>
+
+    <section class="cards">
+      <article class="card">
+        <div class="icon">🍽️</div>
+        <h2>Sample Meal One</h2>
+        <p>Lounge One</p>
+        <p class="price">120 ETB</p>
+        <p class="available">Available</p>
+      </article>
+
+      <article class="card">
+        <div class="icon">🥘</div>
+        <h2>Sample Meal Two</h2>
+        <p>Lounge Two</p>
+        <p class="price">100 ETB</p>
+        <p class="available">Available</p>
+      </article>
+
+      <article class="card">
+        <div class="icon">☕</div>
+        <h2>Sample Coffee</h2>
+        <p>Lounge One</p>
+        <p class="price">40 ETB</p>
+        <p class="finished">Finished today</p>
+      </article>
+    </section>
+  </main>
+
+  <footer>CampusCafe — made for students</footer>
+</body>
+</html>

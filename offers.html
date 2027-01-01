@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Offers — CampusCafe</title>
+  <style>
+    * { margin:0; padding:0; box-sizing:border-box; font-family:Arial,sans-serif; }
+    body { background:#fff8f0; color:#2b2118; }
+    header { display:flex; justify-content:space-between; align-items:center; gap:16px; flex-wrap:wrap; padding:20px 8%; }
+    .logo { font-size:28px; font-weight:bold; color:#8a4b12; text-decoration:none; }
+    nav { display:flex; gap:16px; flex-wrap:wrap; }
+    nav a { color:#2b2118; text-decoration:none; font-weight:bold; }
+    nav a.active { color:#8a4b12; }
+    main { padding:40px 8% 70px; max-width:1000px; margin:auto; }
+    h1 { font-size:42px; margin-bottom:12px; }
+    .intro { color:#6b5a4a; line-height:1.6; margin-bottom:24px; }
+    .cards { display:grid; grid-template-columns:repeat(auto-fit,minmax(240px,1fr)); gap:20px; }
+    .card { background:white; border-radius:16px; padding:26px; box-shadow:0 4px 16px rgba(0,0,0,.08); }
+    .tag { display:inline-block; background:#f3e2cf; color:#8a4b12; padding:5px 10px; border-radius:20px; font-size:13px; font-weight:bold; margin-bottom:14px; }
+    .card h2 { margin-bottom:10px; }
+    .card p { color:#6b5a4a; line-height:1.6; }
+    footer { text-align:center; padding:24px; color:#6b5a4a; font-size:14px; }
+  </style>
+</head>
+<body>
+  <header>
+    <a class="logo" href="index.html">☕ CampusCafe</a>
+    <nav>
+      <a href="lounges.html">Lounges</a>
+      <a href="menu.html">Menu</a>
+      <a class="active" href="offers.html">Offers</a>
+      <a href="contract.html">Contract</a>
+      <a href="map.html">Map</a>
+      <a href="login.html">Login</a>
+    </nav>
+  </header>
+
+  <main>
+    <h1>Special Offers</h1>
+    <p class="intro">Each lounge can post its own offer here. Students can compare offers in one place. These are sample offers.</p>
+
+    <section class="cards">
+      <article class="card">
+        <span class="tag">SAMPLE OFFER</span>
+        <h2>Buy Two, Get One Free</h2>
+        <p>Lounge One<br>For selected meals only.</p>
+      </article>
+
+      <article class="card">
+        <span class="tag">SAMPLE OFFER</span>
+        <h2>Student Discount</h2>
+        <p>Lounge Two<br>Show student ID. Discount is decided by the lounge.</p>
+      </article>
+
+      <article class="card">
+        <span class="tag">SAMPLE OFFER</span>
+        <h2>New Meal Today</h2>
+        <p>Lounge Three<br>Come and try the new meal.</p>
+      </article>
+    </section>
+  </main>
+
+  <footer>CampusCafe — made for students</footer>
+</body>
+</html>

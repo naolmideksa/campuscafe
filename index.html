@@ -9,7 +9,9 @@
     body { background: #fff8f0; color: #2b2118; }
     header { display: flex; justify-content: space-between; align-items: center; padding: 20px 8%; }
     .logo { font-size: 28px; font-weight: bold; color: #8a4b12; }
-    .login-btn { background: #8a4b12; color: white; padding: 10px 22px; border-radius: 20px; text-decoration: none; font-weight: bold; }
+    nav { display: flex; gap: 16px; align-items: center; flex-wrap: wrap; }
+    nav a { color: #2b2118; text-decoration: none; font-weight: bold; }
+    .login-btn { background: #8a4b12; color: white !important; padding: 10px 22px; border-radius: 20px; text-decoration: none; font-weight: bold; }
     main { text-align: center; padding: 70px 20px; }
     h1 { font-size: 52px; margin-bottom: 16px; }
     h1 span { color: #8a4b12; }
@@ -26,13 +28,20 @@
 <body>
   <header>
     <div class="logo">☕ CampusCafe</div>
-    <a class="login-btn" href="login.html">Login</a>
+    <nav>
+      <a href="lounges.html">Lounges</a>
+      <a href="menu.html">Menu</a>
+      <a href="offers.html">Offers</a>
+      <a href="contract.html">Contract</a>
+      <a href="map.html">Map</a>
+      <a class="login-btn" href="login.html">Login</a>
+    </nav>
   </header>
 
   <main>
     <h1>Welcome to <span>CampusCafe</span></h1>
     <p>See the cafe menu, check prices, and know what food is available today — all in one place for students.</p>
-    <a class="start-btn" href="login.html">Get Started</a>
+    <a class="start-btn" href="lounges.html">Get Started</a>
   </main>
 
   <section class="cards">
